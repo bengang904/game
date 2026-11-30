@@ -7,12 +7,12 @@
 
 ## 项目完成情况
 
-- **已完成项目数量**：134
+- **已完成项目数量**：135
 - **未完成项目数量**：2
 
-## 更新日志：2026-11-26
+## 更新日志：2026-11-30
 
-- 添加《铁拳6》
+- 添加《瓦力欧世界》
   
 # 备份项目列表
 
@@ -151,6 +151,7 @@
 | Unreal Tournament | 虚幻竞技场 |[网页代码压缩包](https://archive.org/download/ut-99-web/) |
 | Unreal Tournament 2004 | 虚幻竞技场2004 |[网页代码压缩包](https://archive.org/download/ut2004_202611/) |
 | Urban Terror | 都市恐怖 |[网页代码压缩包](https://archive.org/download/urban-terror-web/) |
+| Wario World | 瓦力欧世界 |[网页代码压缩包](https://archive.org/download/warioworld/) |
 | Wipeout | 反重力赛车 |[网页代码压缩包](https://archive.org/download/wipeout-wasm/) |
 | Woody Woodpecker: Escape from Buzz Buzzard Park | 啄木鸟伍迪：逃离秃鹰公园 |[网页代码压缩包](https://archive.org/download/woody-wasm/)|
 | World of Warcraft | 魔兽世界 |待我上传|
