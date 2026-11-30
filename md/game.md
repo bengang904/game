@@ -7,12 +7,12 @@
 
 ## 项目完成情况
 
-- **已完成项目数量**：135
-- **未完成项目数量**：2
+- **已完成项目数量**：136
+- **未完成项目数量**：1
 
 ## 更新日志：2026-11-30
 
-- 添加《瓦力欧世界》
+- 添加《瓦力欧世界》、《侠盗猎车手：圣安地列斯》
   
 # 备份项目列表
 
@@ -57,7 +57,7 @@
 | Grand Theft Auto 3 | 侠盗猎车手3 |[网页代码压缩包](https://archive.org/download/gta3-wasm-20261120/) |
 | Grand Theft Auto 4 | 侠盗猎车手4 |[网页代码压缩包](https://archive.org/download/gta4-web-v0.1.8/) |
 | Grand Theft Auto: 5 | 侠盗猎车手5 |[网页代码压缩包](https://archive.org/download/gta5-wasm/) |
-| Grand Theft Auto: San Andreas | 侠盗猎车手：圣安地列斯 |待我上传|
+| Grand Theft Auto: San Andreas | 侠盗猎车手：圣安地列斯 |[网页代码压缩包](https://archive.org/download/gtasa-wasm/)|
 | Grand Theft Auto: Vice City | 侠盗猎车手：罪恶都市 |[网页代码压缩包](https://archive.org/download/gta-vc-wasm-20261013/) |
 | GranTurismo 4 | GT赛车4 |[网页代码压缩包](https://archive.org/download/gran-turismo-4_202610/) |
 | GunZ：The Duel | 枪神 |[网页代码压缩包](https://archive.org/download/gunz-wasm/) |
