@@ -7,12 +7,12 @@
 
 ## 项目完成情况
 
-- **已完成项目数量**：136
-- **未完成项目数量**：1
+- **已完成项目数量**：137
+- **未完成项目数量**：0
 
 ## 更新日志：2026-11-30
 
-- 添加《瓦力欧世界》、《侠盗猎车手：圣安地列斯》
+- 添加《魔兽世界》
   
 # 备份项目列表
 
@@ -154,6 +154,6 @@
 | Wario World | 瓦力欧世界 |[网页代码压缩包](https://archive.org/download/warioworld/) |
 | Wipeout | 反重力赛车 |[网页代码压缩包](https://archive.org/download/wipeout-wasm/) |
 | Woody Woodpecker: Escape from Buzz Buzzard Park | 啄木鸟伍迪：逃离秃鹰公园 |[网页代码压缩包](https://archive.org/download/woody-wasm/)|
-| World of Warcraft | 魔兽世界 |待我上传|
+| World of Warcraft | 魔兽世界 |[网页代码压缩包](https://archive.org/download/wow-wasm/)|
 
 - **托管贡献者名单**：@Lolendor、@恒、@AliYa-chen、@dos.zone、@wasm.rip
