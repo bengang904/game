@@ -78,10 +78,16 @@
     "url": "https://war3.2024-10-24.zip"
   },
   {
-    "name": "Minecraft",
-    "icon": "images/Minecraft.jpg",
-    "description": "《Eaglercraft 1.8》 即 Minecraft Java 1.8 移植到网页的非官方版本，支持单人和多人模式，用 WebGL 与 WASM 实现，无需安装客户端即可运行。",
+    "name": "Minecraft 1.8.8",
+    "icon": "images/Minecraft188.jpg",
+    "description": "《Eaglercraft 1.8.8》 即 Minecraft Java 1.8.8 移植到网页的非官方版本，支持单人和多人模式，用 WebGL 与 WASM 实现，无需安装客户端即可运行。",
     "url": "https://mc.2024-10-24.zip"
+  },
+     {
+    "name": "Minecraft 26.3",
+    "icon": "images/Minecraft263.jpg",
+    "description": "《Horizon 26.3》 是一款使用 Rust 语言从零重写的《我的世界》Java 版独立客户端，旨在还原原版玩法、地形生成、生物和红石系统。支持原版存档、多人联机、模组及光影，主打更高性能与更快启动速度。它是开源的非官方项目。",
+    "url": "https://mc26.2024-10-24.zip"
   },
    {
     "name": "Plants vs. Zombies",
