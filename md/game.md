@@ -7,12 +7,12 @@
 
 ## 项目完成情况
 
-- **已完成项目数量**：137
+- **已完成项目数量**：138
 - **未完成项目数量**：0
 
-## 更新日志：2026-11-30
+## 更新日志：2026-12-06
 
-- 添加《魔兽世界》
+- 添加《马克思佩恩》
   
 # 备份项目列表
 
@@ -77,6 +77,7 @@
 | Mario Kart 8 | 马里奥赛车8 |[网页代码压缩包](https://archive.org/download/mk8-wasm-20261020/) |
 | Mario Kart Wii | 马里奥赛车Wii |[网页代码压缩包](https://archive.org/download/mario-kart-wii-wasm/) |
 | Mario Party 4 | 马里奥派对4 |[网页代码压缩包](https://archive.org/download/mario-party-4_202611/) |
+| Max Payne | 马克思佩恩 |[网页代码压缩包](https://archive.org/download/max-payne_202612/) |
 | Meccha Chameleon | 涂鸦躲猫猫 |[网页代码压缩包](https://archive.org/download/mechachameleon/) |
 | Minecraft 1.8.8 | 我的世界1.8.8 |[网页代码压缩包](https://archive.org/download/minecraft-wasm/) |
 | Minecraft 26.3 | 我的世界26.3 |[网页代码压缩包](https://archive.org/download/horizon-26-3-beta/) |
