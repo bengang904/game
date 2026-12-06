@@ -7,12 +7,12 @@
 
 ## 项目完成情况
 
-- **已完成项目数量**：138
+- **已完成项目数量**：139
 - **未完成项目数量**：0
 
 ## 更新日志：2026-12-06
 
-- 添加《马克思佩恩》
+- 添加《马克思佩恩》、《遗迹保卫战》
   
 # 备份项目列表
 
@@ -41,6 +41,7 @@
 | Counter-Strike: Global Offensive | 反恐精英：全球攻势 |[网页代码压缩包](https://archive.org/download/csgo-web/) |
 | Counter-Strike: Source | 反恐精英：起源 |[网页代码压缩包](https://archive.org/download/cs-s-wasm/) |
 | Cyberpunk 2077 | 赛博朋克2077 |[网页代码压缩包](https://archive.org/download/cyberpunk2077-wasm/) |
+| Defense of the Ancients | 遗迹保卫战 |[网页代码压缩包](https://archive.org/download/dota-wasm/) |
 | Diablo | 暗黑破坏神 |[网页代码压缩包](https://archive.org/download/diablo-wasm/) |
 | Doki Doki Literature Club! | 心跳文学部 |[网页代码压缩包](https://archive.org/download/ddlc-wasm/) |
 | Doom3 | 毁灭战士3 |[网页代码压缩包](https://archive.org/download/doom3_202606/) |
