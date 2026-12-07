@@ -7,12 +7,12 @@
 
 ## 项目完成情况
 
-- **已完成项目数量**：140
+- **已完成项目数量**：141
 - **未完成项目数量**：0
 
 ## 更新日志：2026-12-07
 
-- 添加《我的世界：基岩版》
+- 添加《我的世界：基岩版》、《塞尔达传说：旷野之息》
   
 # 备份项目列表
 
@@ -146,6 +146,7 @@
 | Tekken 6 | 铁拳6 |[网页代码压缩包](https://archive.org/download/tekken6_202611/) |
 | Tekken: Dark Resurrection | 铁拳：暗黑复苏 |[网页代码压缩包](https://archive.org/download/tekken-dark-resurrection_202610/) |
 | Terraria | 泰拉瑞亚 |[网页代码压缩包](https://archive.org/download/terraria-wasm/) |
+| The Legend of Zelda: Breath of the Wild.zip | 塞尔达传说：旷野之息 |[网页代码压缩包](https://archive.org/download/the-legend-of-zelda-breath-of-the-wild_202612/) |
 | The Legend of Zelda: The Wind Waker | 塞尔达传说：风之杖 |[网页代码压缩包](https://archive.org/download/wwhd-wasm/) |
 | The Legend of Zelda: Twilight Princess | 塞尔达传说：黄昏公主 |[网页代码压缩包](https://archive.org/download/dusklight-wasm/) |
 | The Movies Stunts & Effects | 电影大亨：特技与特效 |[网页代码压缩包](https://archive.org/download/the-movies-stunts-effects/) |
