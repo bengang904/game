@@ -7,12 +7,12 @@
 
 ## 项目完成情况
 
-- **已完成项目数量**：139
+- **已完成项目数量**：140
 - **未完成项目数量**：0
 
-## 更新日志：2026-12-06
+## 更新日志：2026-12-07
 
-- 添加《马克思佩恩》、《遗迹保卫战》
+- 添加《我的世界：基岩版》
   
 # 备份项目列表
 
@@ -80,8 +80,9 @@
 | Mario Party 4 | 马里奥派对4 |[网页代码压缩包](https://archive.org/download/mario-party-4_202611/) |
 | Max Payne | 马克思佩恩 |[网页代码压缩包](https://archive.org/download/max-payne_202612/) |
 | Meccha Chameleon | 涂鸦躲猫猫 |[网页代码压缩包](https://archive.org/download/mechachameleon/) |
-| Minecraft 1.8.8 | 我的世界1.8.8 |[网页代码压缩包](https://archive.org/download/minecraft-wasm/) |
-| Minecraft 26.3 | 我的世界26.3 |[网页代码压缩包](https://archive.org/download/horizon-26-3-beta/) |
+| Minecraft: Bedrock Edition | 我的世界：基岩版 |[网页代码压缩包](https://archive.org/download/minecraft-bedrock-edition_202612/) |
+| Minecraft Java 1.8.8 | 我的世界 Java 1.8.8 |[网页代码压缩包](https://archive.org/download/minecraft-wasm/) |
+| Minecraft 26.3 | 我的世界 26.3 |[网页代码压缩包](https://archive.org/download/horizon-26-3-beta/) |
 | Minecraft: Pocket Edition | 我的世界：携带版 |[网页代码压缩包](https://archive.org/download/mcpe-wasm/) |
 | Monster Hunter Freedom Unite | 怪物猎人：自由联合 |[网页代码压缩包](https://archive.org/download/mhfu-wasm/) |
 | Mortal Kombat: Armageddon | 真人快打：末日战场 |[网页代码压缩包](https://archive.org/download/mortal-kombat-armageddon-wasm/) |
