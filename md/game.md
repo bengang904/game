@@ -7,12 +7,12 @@
 
 ## 项目完成情况
 
-- **已完成项目数量**：141
+- **已完成项目数量**：142
 - **未完成项目数量**：0
 
-## 更新日志：2026-12-07
+## 更新日志：2026-12-08
 
-- 添加《我的世界：基岩版》、《塞尔达传说：旷野之息》
+- 添加《盖瑞模组》
   
 # 备份项目列表
 
@@ -50,6 +50,7 @@
 | Fallout: New Vegas | 辐射：新维加斯 |[网页代码压缩包](https://archive.org/download/new-vegas_202611/) |
 | Flat Out 2 | Flat Out 2 |[网页代码压缩包](https://archive.org/download/flat-out-2_20261101/) |
 | Fruit Ninja | 水果忍者 |[网页代码压缩包](https://archive.org/download/fruitninja-web/) |
+| Garry's Mod | 盖瑞模组 |[网页代码压缩包](https://archive.org/download/garrysmod_202612/) |
 | Geometry Dash | 几何冲刺 |[网页代码压缩包](https://archive.org/download/geometry-dash_202611/) |
 | Global Operations | 全球行动 |[网页代码压缩包](https://archive.org/download/glops/) |
 | God of War: Chains of Olympus | 战神：奥林匹斯之链 |[网页代码压缩包](https://archive.org/download/god-of-war_202610/) |
