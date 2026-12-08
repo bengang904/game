@@ -7,12 +7,12 @@
 
 ## 项目完成情况
 
-- **已完成项目数量**：142
+- **已完成项目数量**：143
 - **未完成项目数量**：0
 
 ## 更新日志：2026-12-08
 
-- 添加《盖瑞模组》
+- 添加《盖瑞模组》、《你好邻居》
   
 # 备份项目列表
 
@@ -67,6 +67,7 @@
 | Half-Life 2 | 半条命2 |[网页代码压缩包](https://archive.org/download/hl2_20260626/) |
 | Halo: Campaign Evolved | 光环：战役进化 |[网页代码压缩包](https://archive.org/download/halo-wasm/) |
 | Harry Potter and the Chamber of Secrets | 哈利波特：消失的密室 |[网页代码压缩包](https://archive.org/download/hp2-wasm/) |
+| Hello Neighbor | 你好邻居 |[网页代码压缩包](https://archive.org/download/hello-neighbor_202612/) |
 | Heroes of Might and Magic 3 | 魔法门之英雄无敌3 |[网页代码压缩包](https://archive.org/download/heroes3-wasm/) |
 | Hexen II | 毁灭巫师2 |[网页代码压缩包](https://archive.org/download/hexen2-wasm/) |
 | Hollow Knight | 空洞骑士 |[网页代码压缩包](https://archive.org/download/hollow-knight-wasm/) |
