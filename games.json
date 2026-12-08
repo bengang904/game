@@ -107,6 +107,12 @@
     "description": "《Rain World》《Rain World》是一款像素风格的2D生存探索游戏。玩家扮演弱小的蛞蝓猫，在危机四伏的生态系统中寻找食物、躲避捕食者、探索废墟，并在致命暴雨来临前寻找避难所，逐步揭开世界的秘密。",
     "url": "https://rain-world.2024-10-24.zip"
   },
+      {
+    "name": "Command & Conquer: Red Alert 2",
+    "icon": "images/Red Alert 2.jpg",
+    "description": "《Command & Conquer: Red Alert 2》是 Westwood Studios 开发的经典即时战略游戏。玩家指挥盟军或苏联，在架空冷战背景下建造基地、发展科技、生产军队，通过资源管理与战略部署击败敌人。",
+    "url": "https://redalert2.2024-10-24.zip/?redalert2"
+  },
      {
     "name": "Celeste",
     "icon": "images/Celeste.jpg",
