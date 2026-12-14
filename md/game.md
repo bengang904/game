@@ -7,12 +7,12 @@
 
 ## 项目完成情况
 
-- **已完成项目数量**：143
+- **已完成项目数量**：144
 - **未完成项目数量**：0
 
-## 更新日志：2026-12-08
+## 更新日志：2026-12-14
 
-- 添加《盖瑞模组》、《你好邻居》
+- 添加《深海迷航》
   
 # 备份项目列表
 
@@ -135,6 +135,7 @@
 | Stardew Valley | 星露谷物语 |[网页代码压缩包](https://archive.org/download/stardew-wasm/) |
 | Star Wars Battlefront 2| 星球大战：前线2 |[网页代码压缩包](https://archive.org/download/star-wars-battlefront-ii_202611/) |
 | Star Wars Jedi Knight: Jedi Academy | 星球大战绝地武士3：绝地学院 |[网页代码压缩包](https://archive.org/download/openjk-sp-wasm/) |
+| Subnautica | 深海迷航 |[网页代码压缩包](https://archive.org/download/subnautica-port-wasm/) |
 | Subway Surfers | 地铁跑酷 |[网页代码压缩包](https://archive.org/download/subway-surfers-web/) |
 | Super Mario 3D World | 超级马里奥3D世界 |[网页代码压缩包](https://archive.org/download/sm3dw-wasm/) |
 | Super Mario 64 | 超级马里奥64 |[网页代码压缩包](https://archive.org/download/sm64-wasm/) |
