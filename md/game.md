@@ -7,12 +7,12 @@
 
 ## 项目完成情况
 
-- **已完成项目数量**：144
+- **已完成项目数量**：146
 - **未完成项目数量**：0
 
-## 更新日志：2026-12-14
+## 更新日志：2026-12-16
 
-- 添加《深海迷航》
+- 添加《人类一败涂地》、《死亡细胞》
   
 # 备份项目列表
 
@@ -41,6 +41,7 @@
 | Counter-Strike: Global Offensive | 反恐精英：全球攻势 |[网页代码压缩包](https://archive.org/download/csgo-web/) |
 | Counter-Strike: Source | 反恐精英：起源 |[网页代码压缩包](https://archive.org/download/cs-s-wasm/) |
 | Cyberpunk 2077 | 赛博朋克2077 |[网页代码压缩包](https://archive.org/download/cyberpunk2077-wasm/) |
+| Dead Cells | 死亡细胞 |[网页代码压缩包](https://archive.org/download/dead-cells_202612/) |
 | Defense of the Ancients | 遗迹保卫战 |[网页代码压缩包](https://archive.org/download/dota-wasm/) |
 | Diablo | 暗黑破坏神 |[网页代码压缩包](https://archive.org/download/diablo-wasm/) |
 | Doki Doki Literature Club! | 心跳文学部 |[网页代码压缩包](https://archive.org/download/ddlc-wasm/) |
@@ -72,6 +73,7 @@
 | Hexen II | 毁灭巫师2 |[网页代码压缩包](https://archive.org/download/hexen2-wasm/) |
 | Hollow Knight | 空洞骑士 |[网页代码压缩包](https://archive.org/download/hollow-knight-wasm/) |
 | Hollow Knight: Silksong | 空洞骑士：丝之歌 |[网页代码压缩包](https://archive.org/download/hollow-Knight-Silksong-webgame/) |
+| Human: Fall Flat | 人类一败涂地 |[网页代码压缩包](https://archive.org/download/human-fall-flat_202612/) |
 | James Bond 007: Everything or Nothing | 詹姆斯·邦德007：生死抉择 |[网页代码压缩包](https://archive.org/download/007_20261124/) |
 | Kerbal Space Program | 坎巴拉太空计划 |[网页代码压缩包](https://archive.org/download/ksp-wasm/) |
 | LEGO Racers | 乐高赛车 |[网页代码压缩包](https://archive.org/download/lego-racers-web/) |
