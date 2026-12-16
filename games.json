@@ -35,6 +35,12 @@
     "description": "《Morrowind》是是2002年推出的开放世界RPG，玩家探索晨风省瓦登费尔岛，拥有极高自由度，可自定义职业、魔法和玩法。游戏剧情围绕红山、Dagoth Ur和古老文明展开，是《上古卷轴》系列中自由探索与角色扮演深度最高的作品之一。",
     "url": "https://openmw.2024-10-24.zip"
   },
+      {
+    "name": "Team Fortress 2",
+    "icon": "images/Team Fortress 2.jpg",
+    "description": "《Team Fortress 2》是Valve开发的免费多人第一人称团队射击游戏。玩家可选择侦察兵、士兵、间谍等九种职业，在不同地图中合作完成占领据点、运送情报等目标。游戏以卡通画风、职业特色和幽默风格闻名。",
+    "url": "https://tf2.2024-10-24.zip"
+  },
     {
     "name": "Quake III Arena",
     "icon": "images/Quake III Arena.jpg",
