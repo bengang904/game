@@ -29,6 +29,12 @@
     "description": "《Counter-Strike: Source》是 Valve 开发并发行的一款第一人称战术射击游戏，于 2004 年正式推出。它是经典《反恐精英》系列的重要作品，采用 Source 引擎制作，在画面、物理效果、场景表现和音效方面相较早期版本有明显提升。",
     "url": "https://css.2024-10-24.zip"
   },
+    {
+    "name": "Postal 2",
+    "icon": "images/Postal2.jpg",
+    "description": "《Postal 2》是一款2003年发行的开放世界第一人称黑色幽默射击游戏。玩家扮演主角Postal Dude，在小镇完成各种荒诞任务，拥有高度自由的行动方式，充斥暴力、恶搞、讽刺与黑色幽默。",
+    "url": "https://postal2.2024-10-24.zip"
+  },
    {
     "name": "Diablo",
     "icon": "images/Diablo.jpg",
