@@ -95,7 +95,12 @@
     "description": "《Subnautica》是一款开放世界海洋生存冒险游戏。玩家因飞船坠毁被困外星海洋星球，需要探索海底、收集资源、制作装备、建造基地、驾驶潜艇，并揭开星球隐藏的秘密。游戏融合生存、探索、建造与科幻恐怖元素。",
     "url": "https://subnautica.2024-10-24.zip"
   },
-   
+    {
+    "name": "Human: Fall Flat",
+    "icon": "images/hff.jpg",
+    "description": "《Human: Fall Flat》是一款物理模拟解谜游戏。玩家操控软绵绵的角色，在充满机关的关卡中攀爬、搬运、推拉物品，利用物理特性解决谜题。支持单人和多人联机，玩法自由，过程充满搞笑意外。",
+    "url": "https://hff.2024-10-24.zip"
+  },
   {
     "name": "Minecraft 1.8.8",
     "icon": "images/Minecraft188.jpg",
