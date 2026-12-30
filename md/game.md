@@ -7,12 +7,12 @@
 
 ## 项目完成情况
 
-- **已完成项目数量**：146
+- **已完成项目数量**：148
 - **未完成项目数量**：0
 
-## 更新日志：2026-12-16
+## 更新日志：2026-12-30
 
-- 添加《人类一败涂地》、《死亡细胞》
+- 添加《侠盗猎车手：罪恶都市传奇》、《鳄鱼小顽皮爱洗澡》
   
 # 备份项目列表
 
@@ -62,6 +62,7 @@
 | Grand Theft Auto: 5 | 侠盗猎车手5 |[网页代码压缩包](https://archive.org/download/gta5-wasm/) |
 | Grand Theft Auto: San Andreas | 侠盗猎车手：圣安地列斯 |[网页代码压缩包](https://archive.org/download/gtasa-wasm/)|
 | Grand Theft Auto: Vice City | 侠盗猎车手：罪恶都市 |[网页代码压缩包](https://archive.org/download/gta-vc-wasm-20261013/) |
+| Grand Theft Auto: Vice City Stories | 侠盗猎车手：罪恶都市传奇 |[网页代码压缩包](https://archive.org/download/gtavcsweb/) |
 | GranTurismo 4 | GT赛车4 |[网页代码压缩包](https://archive.org/download/gran-turismo-4_202610/) |
 | GunZ：The Duel | 枪神 |[网页代码压缩包](https://archive.org/download/gunz-wasm/) |
 | Half-Life | 半条命 |[网页代码压缩包](https://archive.org/download/webXash/) |
@@ -161,6 +162,7 @@
 | Unreal Tournament 2004 | 虚幻竞技场2004 |[网页代码压缩包](https://archive.org/download/ut2004_202611/) |
 | Urban Terror | 都市恐怖 |[网页代码压缩包](https://archive.org/download/urban-terror-web/) |
 | Wario World | 瓦力欧世界 |[网页代码压缩包](https://archive.org/download/warioworld/) |
+| Where's My Water | 鳄鱼小顽皮爱洗澡 |[网页代码压缩包](https://archive.org/download/wheresmywater-port/) |
 | Wipeout | 反重力赛车 |[网页代码压缩包](https://archive.org/download/wipeout-wasm/) |
 | Woody Woodpecker: Escape from Buzz Buzzard Park | 啄木鸟伍迪：逃离秃鹰公园 |[网页代码压缩包](https://archive.org/download/woody-wasm/)|
 | World of Warcraft | 魔兽世界 |[网页代码压缩包](https://archive.org/download/wow-wasm/)|
