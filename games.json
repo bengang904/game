@@ -2,20 +2,26 @@
     {
     "name": "Grand Theft Auto: III",
     "icon": "images/gta3.jpg",
-    "description": "《侠盗猎车手 3》是Rockstar Games于2001年推出的3D开放世界动作冒险游戏。玩家扮演克劳德，在自由城中驾驶、战斗、完成任务并探索城市。它奠定了现代3D开放世界GTA系列的基础。",
+    "description": "《Grand Theft Auto: III》是Rockstar Games于2001年推出的3D开放世界动作冒险游戏。玩家扮演克劳德，在自由城中驾驶、战斗、完成任务并探索城市。它奠定了现代3D开放世界GTA系列的基础。",
     "url": "https://gta3.2024-10-24.zip"
   },
   {
     "name": "Grand Theft Auto: Vice City",
     "icon": "images/gtavc.jpg",
-    "description": "《侠盗猎车手：罪恶都市》是Rockstar Games于2002年推出的经典开放世界动作冒险游戏。背景设定在1986年的虚构城市“罪恶都市”，玩家扮演汤米·维赛迪，通过完成帮派任务、经营产业，在充满复古80年代霓虹色彩与迈阿密风情的犯罪世界中崛起。",
+    "description": "《Grand Theft Auto: Vice City》是Rockstar Games于2002年推出的经典开放世界动作冒险游戏。背景设定在1986年的虚构城市“罪恶都市”，玩家扮演汤米·维赛迪，通过完成帮派任务、经营产业，在充满复古80年代霓虹色彩与迈阿密风情的犯罪世界中崛起。",
     "url": "https://gtavc.2024-10-24.zip"
   },
     {
     "name": "Grand Theft Auto: San Andreas",
     "icon": "images/gtasa.jpg",
-    "description": "《侠盗猎车手：圣安地列斯》是一款开放世界动作冒险游戏。玩家扮演卡尔·约翰逊，在圣安地列斯州展开冒险，通过驾驶、枪战、任务和帮派斗争，逐步揭开家族背后的阴谋，体验自由探索的犯罪世界。",
+    "description": "《Grand Theft Auto: San Andreas》是一款开放世界动作冒险游戏。玩家扮演卡尔·约翰逊，在圣安地列斯州展开冒险，通过驾驶、枪战、任务和帮派斗争，逐步揭开家族背后的阴谋，体验自由探索的犯罪世界。",
     "url": "https://gtasa.2024-10-24.zip"
+  },
+     {
+    "name": "Grand Theft Auto: Vice City Stories",
+    "icon": "images/gtavcs.jpg",
+    "description": "《Grand Theft Auto: Vice City Stories》Rockstar 于2006年推出的开放世界动作冒险游戏，以1984年的罪恶都市为背景，讲述维克多·万斯的犯罪崛起故事，玩家可以自由探索城市、驾驶载具、完成任务和参与帮派争斗。",
+    "url": "https://gtavcs.2024-10-24.zip"
   },
    {
     "name": "Counter Strike 1.6",
